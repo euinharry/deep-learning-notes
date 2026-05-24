@@ -1,0 +1,9 @@
+# OpenCode agent working directories
+.opencode/
+.swarm/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.sisyphus/
